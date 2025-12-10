@@ -1,4 +1,4 @@
-[Prompt 1-10](https://github.com/rocket-s6/Z-Image-Turbo-[Prompt-Expansion-Comparison/wiki/Prompt-1-10)
+[Prompt 1-10](https://github.com/rocket-s6/Z-Image-Turbo-Prompt-Expansion-Comparison/wiki/Prompt-1-10)
 
 [Prompt 11-20](https://github.com/rocket-s6/Z-Image-Turbo-Prompt-Expansion-Comparison/wiki/Prompt-11-20)
 
