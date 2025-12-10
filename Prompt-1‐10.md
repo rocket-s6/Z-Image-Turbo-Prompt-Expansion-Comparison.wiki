@@ -1,3 +1,4 @@
+Click on image to see full size:
 <a href="https://postimg.cc/R3hjByDy" target="_blank"><img src="https://i.postimg.cc/1zrPpZcm/img-00001.png" alt="img-00001"></a><br><br>
 <a href="https://postimg.cc/3yNPTVc9" target="_blank"><img src="https://i.postimg.cc/W4wjMP6R/img-00002.png" alt="img-00002"></a><br><br>
 <a href="https://postimg.cc/KKjd2wHP" target="_blank"><img src="https://i.postimg.cc/W4wjMPmH/img-00003.png" alt="img-00003"></a><br><br>
